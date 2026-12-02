@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
+<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -80,6 +80,6 @@ Op 64-bits Windows pak je [`FlappyDrone-Windows-x64.zip`](https://github.com/Def
 
 ## Credits
 
-**Based on Flappy Drone, created by DefyGravityFPV / Variable Gravity.** Geïnspireerd door *Flappy Bird* van Dong Nguyen.
+**Flappy Drone was created by DefyGravityFPV / Variable Gravity.** Geïnspireerd door *Flappy Bird* van Dong Nguyen.
 
 De broncode is beschikbaar onder de Flappy Drone Free Distribution License 1.0. Het spel, de mods die onder de licentie vallen en downloads moeten gratis blijven. [Flappy Drone Free Distribution License 1.0](../../LICENSE)

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
+<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -80,6 +80,6 @@ TX15、T15 Pro、ST16、PA01 は EdgeTX Companion で動作確認済みです。
 
 ## クレジット
 
-**Based on Flappy Drone, created by DefyGravityFPV / Variable Gravity.** Dong Nguyen の *Flappy Bird* に着想を得ています。
+**Flappy Drone was created by DefyGravityFPV / Variable Gravity.** Dong Nguyen の *Flappy Bird* に着想を得ています。
 
 ソースコードは [Flappy Drone Free Distribution License 1.0](../../LICENSE) のもとで公開されています。ゲーム、このライセンスが適用される改変版、およびダウンロードは、いずれも無償で提供する必要があります。

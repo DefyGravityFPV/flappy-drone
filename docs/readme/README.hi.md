@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
+<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -84,6 +84,6 @@ EdgeTX Companion में TX15, T15 Pro, ST16 और PA01 का परीक�
 
 ## श्रेय
 
-**Based on Flappy Drone, created by DefyGravityFPV / Variable Gravity.** डोंग न्गुएन के *Flappy Bird* से प्रेरित।
+**Flappy Drone was created by DefyGravityFPV / Variable Gravity.** डोंग न्गुएन के *Flappy Bird* से प्रेरित।
 
 सोर्स कोड [Flappy Drone Free Distribution License 1.0](../../LICENSE) के तहत उपलब्ध है। गेम, लाइसेंस के तहत आने वाले बदलाव और डाउनलोड मुफ़्त रहने चाहिए।

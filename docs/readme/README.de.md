@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
+<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <strong lang="de">Deutsch</strong> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -80,6 +80,6 @@ Entpacke unter 64-Bit-Windows [`FlappyDrone-Windows-x64.zip`](https://github.com
 
 ## Mitwirkende
 
-**Based on Flappy Drone, created by DefyGravityFPV / Variable Gravity.** Inspiriert von *Flappy Bird* von Dong Nguyen.
+**Flappy Drone was created by DefyGravityFPV / Variable Gravity.** Inspiriert von *Flappy Bird* von Dong Nguyen.
 
 Der Quellcode steht unter der Flappy Drone Free Distribution License 1.0 zur Verfügung. Das Spiel, die von der Lizenz erfassten Mods und die Downloads müssen kostenlos bleiben. [Flappy Drone Free Distribution License 1.0](../../LICENSE)

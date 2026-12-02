@@ -78,6 +78,6 @@ On 64-bit Windows, extract [`FlappyDrone-Windows-x64.zip`](https://github.com/De
 
 ## Credits
 
-**Based on Flappy Drone, created by DefyGravityFPV / Variable Gravity.** Inspired by Dong Nguyen’s *Flappy Bird*.
+**Flappy Drone was created by DefyGravityFPV / Variable Gravity.** Inspired by Dong Nguyen’s *Flappy Bird*.
 
 The source is available under the [Flappy Drone Free Distribution License 1.0](LICENSE). The game, covered mods, and downloads must stay free.
