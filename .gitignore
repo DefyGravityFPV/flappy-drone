@@ -1,0 +1,50 @@
+# Build outputs and disposable SD or simulator fixtures.
+/.build/
+/dist/
+*.exe
+.flappy-drone-*/
+.flappy-drone-*.tmp
+.flappy-drone-*.mp4
+FlappyDrone-*.zip
+flappy-drone-arcade-cabinet.zip
+FlappyDrone-Playthrough.mp4
+FlappyDrone-Windows-Playthrough.mp4
+
+# Local art study that the game does not build or ship.
+/assets/gameplay/drone.png
+
+# Maintainer release notes and review capture.
+/docs/RELEASING.md
+/docs/media/FlappyDrone-Menu.png
+
+# EdgeTX runtime state and local diagnostics.
+*.luac
+**/SCRIPTS/FlappyDrone/best-*.dat
+**/SCRIPTS/FlappyDrone/best-*.dat.rejected-*
+**/SCRIPTS/FlappyDrone/language.txt
+/sd/LOGS/
+/sd/MODELS/
+/sd/RADIO/
+/sd/edgetx.sdcard.version
+*.log
+/.cache/
+
+# Workstation files.
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.idea/
+/.vscode/
+*.swp
+
+# Private assistant instructions, configuration, and credentials.
+/AGENTS.local.md
+/CLAUDE.local.md
+/.agents/
+/.claude/
+/.codex/
+/.mcp.json
+/.aws/
+/.env
+/.env.*
+!/.env.example

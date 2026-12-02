@@ -1,0 +1,13 @@
+semver: 3.0.0
+header:
+   name: "Flappy Test"
+disableThrottleWarning: 1
+disableTelemetryWarning: 1
+moduleData:
+   0:
+      type: TYPE_NONE
+   1:
+      type: TYPE_NONE
+screenData:
+   0:
+      LayoutId: "Layout2P1"

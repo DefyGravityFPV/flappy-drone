@@ -1,0 +1,68 @@
+name: Contribution check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-package:
+    name: Windows package and smoke tests
+    runs-on: windows-2025
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check README translations
+        run: pwsh -NoProfile -NonInteractive -File tools/check-readme-translations.ps1 -Strict
+
+      - name: Build Lua 5.3.6 from upstream source
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          $archive = Join-Path $env:RUNNER_TEMP 'lua-5.3.6.tar.gz'
+          $luaSource = Join-Path $env:RUNNER_TEMP 'lua-5.3.6/src'
+          Invoke-WebRequest -Uri 'https://www.lua.org/ftp/lua-5.3.6.tar.gz' -OutFile $archive
+          $expected = 'fc5fd69bb8736323f026672b1b7235da613d7177e72558893a0bdcd320466d60'
+          if ((Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash -ne $expected) {
+            throw 'Lua 5.3.6 source archive SHA-256 mismatch.'
+          }
+          tar.exe -xzf $archive -C $env:RUNNER_TEMP
+
+          $vswhere = Join-Path ${env:ProgramFiles(x86)} 'Microsoft Visual Studio/Installer/vswhere.exe'
+          $visualStudio = & $vswhere -latest -products '*' -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          if (!$visualStudio) { throw 'Visual Studio with the x64 C++ tools is required.' }
+          & (Join-Path $visualStudio 'Common7/Tools/Launch-VsDevShell.ps1') -Arch amd64 -HostArch amd64 -SkipAutomaticLocation
+
+          Push-Location -LiteralPath $luaSource
+          try {
+            $sources = Get-ChildItem -File -Filter '*.c' | Where-Object Name -ne 'luac.c' | Select-Object -ExpandProperty Name
+            # Match the 32-bit Lua number configuration used on EdgeTX.
+            cl.exe /nologo /O2 /MT /DLUA_32BITS /D_CRT_SECURE_NO_WARNINGS /Fe:lua.exe @sources
+            .\lua.exe -v
+          } finally {
+            Pop-Location
+          }
+          "FLAPPY_CI_LUA=$(Join-Path $luaSource 'lua.exe')" >> $env:GITHUB_ENV
+          "FLAPPY_CI_LUA_ARCHIVE=$archive" >> $env:GITHUB_ENV
+
+      - name: Package the standalone game and cabinet
+        run: pwsh -NoProfile -NonInteractive -File tools/package.ps1 -SkipPlaythrough
+
+      - name: Run packaged launcher and cabinet smoke tests
+        run: pwsh -NoProfile -NonInteractive -File tools/test.ps1 -LuaPath $env:FLAPPY_CI_LUA
+
+      - name: Package the Windows player
+        run: pwsh -NoProfile -NonInteractive -File tools/package-windows.ps1 -LuaArchive $env:FLAPPY_CI_LUA_ARCHIVE
+
+      - name: Run the Windows controls and save smoke tests
+        run: pwsh -NoProfile -NonInteractive -File tools/test-windows.ps1
