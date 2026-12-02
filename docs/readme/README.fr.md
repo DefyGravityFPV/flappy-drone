@@ -1,10 +1,28 @@
-<!-- Source README.md SHA256: e3e32a06339607e4fb95d5797f4e1456eeffdf6e1cb434b9fa9f21dce40ca69b -->
+<!-- Source README.md SHA256: b01a641f6c7abfd4e840cbff1be761e8211ac1fc9ea565d489549c163b845fd3 -->
 
-<p align="center">
-  <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <strong lang="fr">Français</strong> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
-  <a href="README.nl.md" lang="nl">Nederlands</a> · <a href="README.pl.md" lang="pl">Polski</a> · <a href="README.tr.md" lang="tr">Türkçe</a> · <a href="README.uk.md" lang="uk">Українська</a> · <a href="README.ru.md" lang="ru">Русский</a> · <a href="README.ar.md" lang="ar" dir="rtl">العربية</a><br>
-  <a href="README.hi.md" lang="hi">हिन्दी</a> · <a href="README.ja.md" lang="ja">日本語</a> · <a href="README.ko.md" lang="ko">한국어</a> · <a href="README.zh-CN.md" lang="zh-CN">简体中文</a> · <a href="README.zh-TW.md" lang="zh-TW">繁體中文</a>
+<details>
+<summary lang="fr">🌐 Langues · <strong>Français</strong></summary>
+
+<p>
+  <a href="../../README.md" lang="en">English</a> ·
+  <a href="README.es.md" lang="es">Español</a> ·
+  <strong lang="fr">Français</strong> ·
+  <a href="README.de.md" lang="de">Deutsch</a> ·
+  <a href="README.it.md" lang="it">Italiano</a> ·
+  <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a> ·
+  <a href="README.nl.md" lang="nl">Nederlands</a> ·
+  <a href="README.pl.md" lang="pl">Polski</a> ·
+  <a href="README.tr.md" lang="tr">Türkçe</a> ·
+  <a href="README.uk.md" lang="uk">Українська</a> ·
+  <a href="README.ru.md" lang="ru">Русский</a> ·
+  <a href="README.ar.md" lang="ar" dir="rtl">العربية</a> ·
+  <a href="README.hi.md" lang="hi">हिन्दी</a> ·
+  <a href="README.ja.md" lang="ja">日本語</a> ·
+  <a href="README.ko.md" lang="ko">한국어</a> ·
+  <a href="README.zh-CN.md" lang="zh-CN">简体中文</a> ·
+  <a href="README.zh-TW.md" lang="zh-TW">繁體中文</a>
 </p>
+</details>
 
 <h1 align="center">Flappy Drone</h1>
 
