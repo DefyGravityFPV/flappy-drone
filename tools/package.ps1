@@ -12,7 +12,7 @@ $ErrorActionPreference = 'Stop'
 $payload = @(Get-FlappyDronePayload)
 $output = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputDirectory)
 [void][IO.Directory]::CreateDirectory($output)
-$destination = Join-Path $output 'FlappyDrone-TX15.zip'
+$destination = Join-Path $output 'FlappyDrone-EdgeTX.zip'
 $stage = Join-Path $output ('.flappy-drone-' + [guid]::NewGuid().ToString('N') + '.tmp')
 # Store a fixed DOS-compatible timestamp because ZIP fields omit timezone information.
 $timestamp = [DateTimeOffset]::new(2000, 1, 1, 0, 0, 0, [TimeSpan]::Zero)

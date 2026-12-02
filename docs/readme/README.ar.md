@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: a277bfd2d29789ad15f1e62639127a5ed67db33ecb92e33bb8fbb53fb797e814 -->
+<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -7,6 +7,8 @@
 </p>
 
 <h1 align="center">Flappy Drone</h1>
+
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>تنزيل نسخة EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>تنزيل نسخة Windows (x64)</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">كل الإصدارات</a></p>
 
 <p align="center" dir="rtl">لعبة أركيد مجانية بلا نهاية لطائرات FPV على أجهزة تحكم EdgeTX ذات الشاشات الملونة. حلّق بين الأنابيب النحاسية بينما تضيق الممرات وتزداد سرعة المسار.</p>
 
@@ -61,7 +63,7 @@
 
 ## التثبيت
 
-1. نزّل `FlappyDrone-TX15.zip` من قسم **Releases**. تستخدم جميع الأجهزة المدرجة الملف نفسه.
+1. نزّل [`FlappyDrone-EdgeTX.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip) من قسم **Releases**. تستخدم جميع الأجهزة المدرجة الملف نفسه.
 2. استخدم **USB Storage** للوصول إلى ذاكرة جهاز التحكم الداخلية أو بطاقة SD. يمكنك أيضًا استخدام قارئ بطاقات إذا كانت بطاقة SD قابلة للإزالة. فكّ ضغط الملف بحيث يظهر المجلد `SCRIPTS` في المستوى الأعلى من وحدة التخزين.
 3. اضبط **Internal RF** و**External RF** على **Off** في **Model Setup**، ثم افتح **Flappy Drone** من **Tools** أو **Apps**.
 
@@ -78,7 +80,7 @@
 <details>
 <summary>إصدار Windows</summary>
 
-على Windows بإصدار 64 بت، فكّ ضغط `FlappyDrone-Windows-x64.zip` من قسم **Releases** وافتح **FlappyDrone.exe**. الواجهة باللغة الإنجليزية وتدعم لوحة المفاتيح ووحدة تحكم Xbox وجهاز تحكم لاسلكي متصل عبر USB. [إعداد جهاز التحكم عبر USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
+على Windows بإصدار 64 بت، فكّ ضغط [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) من قسم **Releases** وافتح **FlappyDrone.exe**. الواجهة باللغة الإنجليزية وتدعم لوحة المفاتيح ووحدة تحكم Xbox وجهاز تحكم لاسلكي متصل عبر USB. [إعداد جهاز التحكم عبر USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
 
 </details>
 

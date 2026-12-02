@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: a277bfd2d29789ad15f1e62639127a5ed67db33ecb92e33bb8fbb53fb797e814 -->
+<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -7,6 +7,8 @@
 </p>
 
 <h1 align="center">Flappy Drone</h1>
+
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>下載 EdgeTX 版</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>下載 Windows（x64）版</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">所有版本</a></p>
 
 <p align="center">一款專為彩色螢幕 EdgeTX 遙控器打造的免費無盡 FPV 街機遊戲。飛行速度逐漸加快，銅管間隙越來越窄，試試你能飛多遠。</p>
 
@@ -55,7 +57,7 @@ TX15、T15 Pro、ST16 和 PA01 已在 EdgeTX Companion 中測試。其他機型�
 
 ## 安裝
 
-1. 從 Releases 下載 `FlappyDrone-TX15.zip`。所有支援的遙控器都使用同一個 ZIP 檔。
+1. 從 Releases 下載 [`FlappyDrone-EdgeTX.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip)。所有支援的遙控器都使用同一個 ZIP 檔。
 2. 透過 **USB Storage** 存取遙控器的內建儲存空間或 SD 卡。可取出的 SD 卡也可以用讀卡機讀取。解壓縮 ZIP，讓 `SCRIPTS` 位於根目錄。
 3. 在 **Model Setup** 中將 **Internal RF** 和 **External RF** 都設為 **Off**，再從 **Tools** 或 **Apps** 開啟 **Flappy Drone**。
 
@@ -72,7 +74,7 @@ TX15、T15 Pro、ST16 和 PA01 已在 EdgeTX Companion 中測試。其他機型�
 <details>
 <summary>Windows 版本</summary>
 
-在 64 位元 Windows 上，從 Releases 下載並解壓縮 `FlappyDrone-Windows-x64.zip`，再開啟 **FlappyDrone.exe**。介面為英文，支援鍵盤、Xbox 控制器和透過 USB 連接的遙控器。[設定 USB 遙控器](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
+在 64 位元 Windows 上，從 Releases 下載並解壓縮 [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip)，再開啟 **FlappyDrone.exe**。介面為英文，支援鍵盤、Xbox 控制器和透過 USB 連接的遙控器。[設定 USB 遙控器](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
 
 </details>
 

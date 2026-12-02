@@ -2,7 +2,7 @@
 [CmdletBinding()]
 param(
     [string]$CompanionBin = (Join-Path ${env:ProgramFiles(x86)} 'EdgeTX/Companion 3.0/bin'),
-    [string]$ZipPath = (Join-Path $PSScriptRoot '../../dist/FlappyDrone-TX15.zip'),
+    [string]$ZipPath = (Join-Path $PSScriptRoot '../../dist/FlappyDrone-EdgeTX.zip'),
     [string]$OutputRoot = (Join-Path $PSScriptRoot '../../.build/native-tx15'),
     [string]$VideoPath = (Join-Path $PSScriptRoot '../../dist/FlappyDrone-Playthrough.mp4'),
     [switch]$MeasureLua,

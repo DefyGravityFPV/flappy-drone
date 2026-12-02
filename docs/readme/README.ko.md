@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: a277bfd2d29789ad15f1e62639127a5ed67db33ecb92e33bb8fbb53fb797e814 -->
+<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -7,6 +7,8 @@
 </p>
 
 <h1 align="center">Flappy Drone</h1>
+
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX용 다운로드</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Windows (x64)용 다운로드</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">모든 릴리스</a></p>
 
 <p align="center">컬러 화면이 있는 EdgeTX 조종기에서 즐기는 무료 무한 FPV 아케이드 게임입니다. 구리 파이프 사이를 통과하세요. 코스가 진행될수록 속도가 빨라지고 틈은 좁아집니다.</p>
 
@@ -55,7 +57,7 @@ TX15, T15 Pro, ST16, PA01은 EdgeTX Companion으로 테스트했습니다. 다�
 
 ## 설치
 
-1. Releases에서 `FlappyDrone-TX15.zip`을 다운로드합니다. 모든 지원 조종기에 같은 ZIP 파일을 사용합니다.
+1. Releases에서 [`FlappyDrone-EdgeTX.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip)을 다운로드합니다. 모든 지원 조종기에 같은 ZIP 파일을 사용합니다.
 2. **USB Storage**를 사용해 조종기의 내장 저장소나 SD 카드에 접근합니다. 분리할 수 있는 SD 카드는 카드 리더기로도 읽을 수 있습니다. ZIP의 압축을 풀 때 `SCRIPTS`가 최상위 폴더에 오도록 합니다.
 3. **Model Setup**에서 **Internal RF**와 **External RF**를 모두 **Off**로 설정한 뒤 **Tools** 또는 **Apps**에서 **Flappy Drone**을 엽니다.
 
@@ -72,7 +74,7 @@ TX15, T15 Pro, ST16, PA01은 EdgeTX Companion으로 테스트했습니다. 다�
 <details>
 <summary>Windows 버전</summary>
 
-64비트 Windows에서는 Releases의 `FlappyDrone-Windows-x64.zip`을 다운로드해 압축을 풀고 **FlappyDrone.exe**를 엽니다. 인터페이스는 영어이며 키보드, Xbox 컨트롤러, USB로 연결한 조종기를 지원합니다. [USB 조종기 설정](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
+64비트 Windows에서는 Releases의 [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip)을 다운로드해 압축을 풀고 **FlappyDrone.exe**를 엽니다. 인터페이스는 영어이며 키보드, Xbox 컨트롤러, USB로 연결한 조종기를 지원합니다. [USB 조종기 설정](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
 
 </details>
 

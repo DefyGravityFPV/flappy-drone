@@ -13,7 +13,7 @@ try {
     if ($Quick) {
         & $lua tools/replay.lua
     } else {
-        $zip = Join-Path $root 'dist/FlappyDrone-TX15.zip'
+        $zip = Join-Path $root 'dist/FlappyDrone-EdgeTX.zip'
         if (!(Test-Path -LiteralPath $zip -PathType Leaf)) {
             throw 'Run tools/package.ps1 to build the SD ZIP first.'
         }

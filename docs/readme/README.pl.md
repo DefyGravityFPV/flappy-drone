@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: a277bfd2d29789ad15f1e62639127a5ed67db33ecb92e33bb8fbb53fb797e814 -->
+<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -7,6 +7,8 @@
 </p>
 
 <h1 align="center">Flappy Drone</h1>
+
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Pobierz na EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Pobierz na Windows (x64)</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Wszystkie wydania</a></p>
 
 <p align="center">Darmowa gra zręcznościowa FPV z niekończącą się trasą na aparatury EdgeTX z kolorowym ekranem. Przelatuj między miedzianymi rurami. Z czasem prześwity się zwężają, a tempo rośnie.</p>
 
@@ -55,7 +57,7 @@ W EdgeTX Companion sprawdzono TX15, T15 Pro, ST16 i PA01. Pozostałe profile spr
 
 ## Instalacja
 
-1. Pobierz `FlappyDrone-TX15.zip` z sekcji Releases. Wszystkie wymienione aparatury korzystają z tego samego archiwum.
+1. Pobierz [`FlappyDrone-EdgeTX.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip) z sekcji Releases. Wszystkie wymienione aparatury korzystają z tego samego archiwum.
 2. Użyj **USB Storage**, aby uzyskać dostęp do pamięci wewnętrznej lub karty SD aparatury. Czytnik kart też się nadaje, jeśli kartę SD można wyjąć. Rozpakuj archiwum tak, aby folder `SCRIPTS` znalazł się w katalogu głównym.
 3. W **Model Setup** ustaw **Internal RF** i **External RF** na **Off**, a następnie uruchom **Flappy Drone** z menu **Tools** lub **Apps**.
 
@@ -72,7 +74,7 @@ Zbuduj grę zgodnie z [przewodnikiem dla współtwórców](../../CONTRIBUTING.md
 <details>
 <summary>Wersja dla Windows</summary>
 
-W 64-bitowym systemie Windows rozpakuj `FlappyDrone-Windows-x64.zip` z sekcji Releases i uruchom **FlappyDrone.exe**. Angielski interfejs obsługuje klawiaturę, kontroler Xbox lub aparaturę podłączoną przez USB. [Konfiguracja aparatury przez USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
+W 64-bitowym systemie Windows rozpakuj [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) z sekcji Releases i uruchom **FlappyDrone.exe**. Angielski interfejs obsługuje klawiaturę, kontroler Xbox lub aparaturę podłączoną przez USB. [Konfiguracja aparatury przez USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
 
 </details>
 

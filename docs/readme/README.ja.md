@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: a277bfd2d29789ad15f1e62639127a5ed67db33ecb92e33bb8fbb53fb797e814 -->
+<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -7,6 +7,8 @@
 </p>
 
 <h1 align="center">Flappy Drone</h1>
+
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX 版をダウンロード</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Windows (x64) 版をダウンロード</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">すべてのリリース</a></p>
 
 <p align="center">カラー画面付きの EdgeTX 送信機で遊べる、無料のエンドレス FPV アーケードゲームです。進むほどスピードが上がり、銅パイプの隙間はどんどん狭くなります。</p>
 
@@ -55,7 +57,7 @@ TX15、T15 Pro、ST16、PA01 は EdgeTX Companion で動作確認済みです。
 
 ## インストール
 
-1. Releases から `FlappyDrone-TX15.zip` をダウンロードします。対応送信機にはすべて同じ ZIP を使用します。
+1. Releases から [`FlappyDrone-EdgeTX.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip) をダウンロードします。対応送信機にはすべて同じ ZIP を使用します。
 2. **USB Storage** を使い、送信機の内蔵ストレージまたは SD カードにアクセスします。取り外せる SD カードにはカードリーダーも使えます。ZIP を展開し、`SCRIPTS` が一番上の階層に来るようにします。
 3. **Model Setup** で **Internal RF** と **External RF** を **Off** に設定し、**Tools** または **Apps** から **Flappy Drone** を開きます。
 
@@ -72,7 +74,7 @@ TX15、T15 Pro、ST16、PA01 は EdgeTX Companion で動作確認済みです。
 <details>
 <summary>Windows 版</summary>
 
-64 ビット版 Windows では、Releases から `FlappyDrone-Windows-x64.zip` を取得して展開し、**FlappyDrone.exe** を開きます。画面表示は英語です。キーボード、Xbox コントローラー、または USB 接続の送信機を使えます。[USB 送信機の設定](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
+64 ビット版 Windows では、Releases から [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) を取得して展開し、**FlappyDrone.exe** を開きます。画面表示は英語です。キーボード、Xbox コントローラー、または USB 接続の送信機を使えます。[USB 送信機の設定](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
 
 </details>
 

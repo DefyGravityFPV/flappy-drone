@@ -41,7 +41,7 @@ pwsh -NoProfile -File tools/package.ps1
 pwsh -NoProfile -File tools/test.ps1
 ```
 
-The build writes the verified game ZIP to `dist/FlappyDrone-TX15.zip`, a native simulator playthrough with game audio to `dist/FlappyDrone-Playthrough.mp4`, and the cabinet files to `dist/arcade-cabinet/flappy-drone/`. The simulator SD and raw test logs live under `.build/`. The full test exercises the packaged launcher with simulated EdgeTX APIs, RF lockout, all four stick modes, retry, score recovery, and cabinet parity. It also runs the modeled radio matrix in [controller-test.lua](tools/controller-test.lua). Its pilot results come from a model. Add `-Quick` to `tools/test.ps1` for the flight-only replay.
+The build writes the verified game ZIP to `dist/FlappyDrone-EdgeTX.zip`, a native simulator playthrough with game audio to `dist/FlappyDrone-Playthrough.mp4`, and the cabinet files to `dist/arcade-cabinet/flappy-drone/`. The simulator SD and raw test logs live under `.build/`. The full test exercises the packaged launcher with simulated EdgeTX APIs, RF lockout, all four stick modes, retry, score recovery, and cabinet parity. It also runs the modeled radio matrix in [controller-test.lua](tools/controller-test.lua). Its pilot results come from a model. Add `-Quick` to `tools/test.ps1` for the flight-only replay.
 
 The [difficulty benchmark](tools/human-flight.lua) reports clears at 10, 30, and 50. It uses visible gaps sampled at 20 Hz, bounded stick travel, rounded aim, and reaction delay. The slower and delayed-turn profiles leave less time for each turn. The full test also checks that the cabinet clears and crashes in the same places under the same inputs.
 

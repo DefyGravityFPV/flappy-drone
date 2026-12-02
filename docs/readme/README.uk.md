@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: a277bfd2d29789ad15f1e62639127a5ed67db33ecb92e33bb8fbb53fb797e814 -->
+<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -7,6 +7,8 @@
 </p>
 
 <h1 align="center">Flappy Drone</h1>
+
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Завантажити для EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Завантажити для Windows (x64)</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Усі випуски</a></p>
 
 <p align="center">Безкоштовна FPV-аркада для пультів EdgeTX із кольоровим екраном. Летіть нескінченною трасою між мідними трубами. Що далі, то вужчі проміжки й вища швидкість.</p>
 
@@ -55,7 +57,7 @@
 
 ## Установлення
 
-1. Завантажте `FlappyDrone-TX15.zip` із розділу Releases. Один архів підходить для всіх пультів зі списку.
+1. Завантажте [`FlappyDrone-EdgeTX.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip) із розділу Releases. Один архів підходить для всіх пультів зі списку.
 2. У режимі **USB Storage** відкрийте внутрішню пам’ять або SD-картку пульта. Для знімної SD-картки також можна скористатися кардридером. Розпакуйте архів так, щоб папка `SCRIPTS` опинилася в кореневому каталозі.
 3. У **Model Setup** установіть для **Internal RF** і **External RF** значення **Off**, а тоді запустіть **Flappy Drone** з меню **Tools** або **Apps**.
 
@@ -72,7 +74,7 @@
 <details>
 <summary>Версія для Windows</summary>
 
-У 64-розрядній Windows розпакуйте `FlappyDrone-Windows-x64.zip` із розділу Releases й запустіть **FlappyDrone.exe**. Англомовний інтерфейс підтримує клавіатуру, контролер Xbox і пульт, під’єднаний через USB. [Налаштування підключення пульта через USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/docs/readme/README.uk.md#play-over-usb-on-windows)
+У 64-розрядній Windows розпакуйте [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) із розділу Releases й запустіть **FlappyDrone.exe**. Англомовний інтерфейс підтримує клавіатуру, контролер Xbox і пульт, під’єднаний через USB. [Налаштування підключення пульта через USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/docs/readme/README.uk.md#play-over-usb-on-windows)
 
 </details>
 

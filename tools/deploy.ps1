@@ -8,7 +8,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-if (-not $ZipPath) { $ZipPath = Join-Path $PSScriptRoot '../dist/FlappyDrone-TX15.zip' }
+if (-not $ZipPath) { $ZipPath = Join-Path $PSScriptRoot '../dist/FlappyDrone-EdgeTX.zip' }
 . (Join-Path $PSScriptRoot 'payload.ps1')
 
 function Show-DeployBanner {

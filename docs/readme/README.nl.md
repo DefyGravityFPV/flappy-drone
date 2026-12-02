@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: a277bfd2d29789ad15f1e62639127a5ed67db33ecb92e33bb8fbb53fb797e814 -->
+<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -7,6 +7,8 @@
 </p>
 
 <h1 align="center">Flappy Drone</h1>
+
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Download voor EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Download voor Windows (x64)</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Alle releases</a></p>
 
 <p align="center">Een gratis, eindeloos FPV-arcadespel voor EdgeTX-zenders met een kleurenscherm. Vlieg tussen koperen buizen door terwijl het tempo stijgt en de doorgangen smaller worden.</p>
 
@@ -55,7 +57,7 @@ De TX15, T15 Pro, ST16 en PA01 zijn getest in EdgeTX Companion. De overige profi
 
 ## Installatie
 
-1. Download `FlappyDrone-TX15.zip` bij **Releases**. Je gebruikt hetzelfde ZIP-bestand voor alle genoemde zenders.
+1. Download [`FlappyDrone-EdgeTX.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip) bij **Releases**. Je gebruikt hetzelfde ZIP-bestand voor alle genoemde zenders.
 2. Open het interne geheugen of de SD-kaart van de zender via **USB Storage**. Voor een uitneembare SD-kaart kun je ook een kaartlezer gebruiken. Pak het ZIP-bestand uit zodat `SCRIPTS` in de hoofdmap staat.
 3. Zet **Internal RF** en **External RF** op **Off** in **Model Setup**. Open daarna **Flappy Drone** via **Tools** of **Apps**.
 
@@ -72,7 +74,7 @@ In de handleiding lees je hoe je het spel bouwt. Maak als eerste wijziging de do
 <details>
 <summary>Windows-versie</summary>
 
-Op 64-bits Windows pak je `FlappyDrone-Windows-x64.zip` uit de sectie **Releases** uit. Open daarna **FlappyDrone.exe**. De interface is Engelstalig en werkt met een toetsenbord, Xbox-controller of USB-zender. [USB-zender instellen](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
+Op 64-bits Windows pak je [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) uit de sectie **Releases** uit. Open daarna **FlappyDrone.exe**. De interface is Engelstalig en werkt met een toetsenbord, Xbox-controller of USB-zender. [USB-zender instellen](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
 
 </details>
 

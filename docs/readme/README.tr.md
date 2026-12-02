@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: a277bfd2d29789ad15f1e62639127a5ed67db33ecb92e33bb8fbb53fb797e814 -->
+<!-- Source README.md SHA256: 4a13e65936aea861f0901d6313ebe075e29e4740988dd340d4b3eda58dff908f -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -7,6 +7,8 @@
 </p>
 
 <h1 align="center">Flappy Drone</h1>
+
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX için indir</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Windows (x64) için indir</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Tüm sürümler</a></p>
 
 <p align="center">Renkli ekranlı EdgeTX kumandaları için ücretsiz, sonsuz bir FPV arcade oyunu. Parkur hızlanıp açıklıklar daralırken bakır boruların arasından uçun.</p>
 
@@ -55,7 +57,7 @@ TX15, T15 Pro, ST16 ve PA01, EdgeTX Companion'da test edildi. Diğer profiller s
 
 ## Kurulum
 
-1. Releases bölümünden `FlappyDrone-TX15.zip` dosyasını indirin. Listedeki tüm kumandalar aynı ZIP dosyasını kullanır.
+1. Releases bölümünden [`FlappyDrone-EdgeTX.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip) dosyasını indirin. Listedeki tüm kumandalar aynı ZIP dosyasını kullanır.
 2. **USB Storage** ile kumandanın dâhili belleğine veya SD kartına erişin. Çıkarılabilir SD kartlar için kart okuyucu da kullanabilirsiniz. ZIP dosyasını `SCRIPTS` klasörü kök dizinde kalacak şekilde açın.
 3. **Model Setup** menüsünde **Internal RF** ve **External RF** ayarlarını **Off** yapın. Ardından **Flappy Drone** oyununu **Tools** veya **Apps** menüsünden açın.
 
@@ -72,7 +74,7 @@ Oyunu [katkı kılavuzunu](../../CONTRIBUTING.md) izleyerek derleyin. İlk oynan
 <details>
 <summary>Windows sürümü</summary>
 
-64 bit Windows'ta Releases bölümünden indirdiğiniz `FlappyDrone-Windows-x64.zip` dosyasını açın ve **FlappyDrone.exe** dosyasını çalıştırın. İngilizce arayüz klavye, Xbox kumandası ve USB üzerinden bağlanan radyo kumandasını destekler. [USB kumanda kurulumu](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
+64 bit Windows'ta Releases bölümünden indirdiğiniz [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) dosyasını açın ve **FlappyDrone.exe** dosyasını çalıştırın. İngilizce arayüz klavye, Xbox kumandası ve USB üzerinden bağlanan radyo kumandasını destekler. [USB kumanda kurulumu](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
 
 </details>
 
