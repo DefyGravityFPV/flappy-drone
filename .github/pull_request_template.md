@@ -4,7 +4,7 @@
 
 ## Verification
 
-- [ ] I ran the [Windows contribution check](../CONTRIBUTING.md#windows-contribution-check).
+- [ ] I ran the [EdgeTX and cabinet contribution check](../CONTRIBUTING.md#edgetx-and-cabinet-contribution-check).
 - [ ] For rule changes, I played the standalone game and cabinet and recorded the results. Skip this for docs-only changes.
 - [ ] The diff contains only intended source, assets, tests, and docs.
 

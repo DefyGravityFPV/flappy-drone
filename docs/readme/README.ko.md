@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
+<!-- Source README.md SHA256: e3e32a06339607e4fb95d5797f4e1456eeffdf6e1cb434b9fa9f21dce40ca69b -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -8,7 +8,7 @@
 
 <h1 align="center">Flappy Drone</h1>
 
-<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX용 다운로드</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Windows (x64)용 다운로드</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">모든 릴리스</a></p>
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX용 다운로드</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">모든 릴리스</a></p>
 
 <p align="center">컬러 화면이 있는 EdgeTX 조종기에서 즐기는 무료 무한 FPV 아케이드 게임입니다. 구리 파이프 사이를 통과하세요. 코스가 진행될수록 속도가 빨라지고 틈은 좁아집니다.</p>
 
@@ -70,13 +70,6 @@ TX15, T15 Pro, ST16, PA01은 EdgeTX Companion으로 테스트했습니다. 다�
 ## 빌드와 프로젝트 기여
 
 [기여 안내서](../../CONTRIBUTING.md)에 따라 게임을 빌드할 수 있습니다. 처음에는 [초반 파이프의 틈을 넓혀 보고](../../CONTRIBUTING.md#make-a-first-change), 바꾼 결과를 EdgeTX와 아케이드 기기에서 각각 플레이해 보세요.
-
-<details>
-<summary>Windows 버전</summary>
-
-64비트 Windows에서는 Releases의 [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip)을 다운로드해 압축을 풀고 **FlappyDrone.exe**를 엽니다. 인터페이스는 영어이며 키보드, Xbox 컨트롤러, USB로 연결한 조종기를 지원합니다. [USB 조종기 설정](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
-
-</details>
 
 ## 제작진
 

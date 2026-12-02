@@ -8,7 +8,6 @@
 FlappyDrone-*.zip
 flappy-drone-arcade-cabinet.zip
 FlappyDrone-Playthrough.mp4
-FlappyDrone-Windows-Playthrough.mp4
 
 # Local art study that the game does not build or ship.
 /assets/gameplay/drone.png

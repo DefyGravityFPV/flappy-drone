@@ -6,7 +6,7 @@
 
 <h1 align="center">Flappy Drone</h1>
 
-<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Download for EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Download for Windows (x64)</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">All releases</a></p>
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Download for EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">All releases</a></p>
 
 <p align="center">A free, endless FPV arcade game for color EdgeTX radios. Fly through copper pipes as the gaps tighten and the course speeds up.</p>
 
@@ -68,13 +68,6 @@ The game follows your radio’s menu language and supports 28 languages, includi
 ## Build, extend, and contribute
 
 Build the game with the [contributor guide](CONTRIBUTING.md). For a first playable change, [widen the opening pipe gaps](CONTRIBUTING.md#make-a-first-change) and try the result on EdgeTX and in the arcade cabinet.
-
-<details>
-<summary>Windows version</summary>
-
-On 64-bit Windows, extract [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) and open **FlappyDrone.exe**. The English interface supports a keyboard, Xbox controller, or USB radio. [USB radio setup](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
-
-</details>
 
 ## Credits
 

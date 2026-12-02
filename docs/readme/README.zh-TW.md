@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
+<!-- Source README.md SHA256: e3e32a06339607e4fb95d5797f4e1456eeffdf6e1cb434b9fa9f21dce40ca69b -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -8,7 +8,7 @@
 
 <h1 align="center">Flappy Drone</h1>
 
-<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>下載 EdgeTX 版</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>下載 Windows（x64）版</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">所有版本</a></p>
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>下載 EdgeTX 版</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">所有版本</a></p>
 
 <p align="center">一款專為彩色螢幕 EdgeTX 遙控器打造的免費無盡 FPV 街機遊戲。飛行速度逐漸加快，銅管間隙越來越窄，試試你能飛多遠。</p>
 
@@ -70,13 +70,6 @@ TX15、T15 Pro、ST16 和 PA01 已在 EdgeTX Companion 中測試。其他機型�
 ## 建置與參與開發
 
 依照[貢獻指南](../../CONTRIBUTING.md)建置遊戲。第一次修改可以先[加寬前幾組銅管的間隙](../../CONTRIBUTING.md#make-a-first-change)，再到 EdgeTX 和街機機台上試玩修改後的版本。
-
-<details>
-<summary>Windows 版本</summary>
-
-在 64 位元 Windows 上，從 Releases 下載並解壓縮 [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip)，再開啟 **FlappyDrone.exe**。介面為英文，支援鍵盤、Xbox 控制器和透過 USB 連接的遙控器。[設定 USB 遙控器](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
-
-</details>
 
 ## 製作人員
 

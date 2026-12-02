@@ -10,8 +10,8 @@ permissions:
   contents: read
 
 jobs:
-  windows-package:
-    name: Windows package and smoke tests
+  edgetx-package:
+    name: EdgeTX package and cabinet smoke tests
     runs-on: windows-2025
     timeout-minutes: 15
     defaults:
@@ -53,16 +53,9 @@ jobs:
             Pop-Location
           }
           "FLAPPY_CI_LUA=$(Join-Path $luaSource 'lua.exe')" >> $env:GITHUB_ENV
-          "FLAPPY_CI_LUA_ARCHIVE=$archive" >> $env:GITHUB_ENV
 
       - name: Package the standalone game and cabinet
         run: pwsh -NoProfile -NonInteractive -File tools/package.ps1 -SkipPlaythrough
 
       - name: Run packaged launcher and cabinet smoke tests
         run: pwsh -NoProfile -NonInteractive -File tools/test.ps1 -LuaPath $env:FLAPPY_CI_LUA
-
-      - name: Package the Windows player
-        run: pwsh -NoProfile -NonInteractive -File tools/package-windows.ps1 -LuaArchive $env:FLAPPY_CI_LUA_ARCHIVE
-
-      - name: Run the Windows controls and save smoke tests
-        run: pwsh -NoProfile -NonInteractive -File tools/test-windows.ps1

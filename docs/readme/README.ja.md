@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
+<!-- Source README.md SHA256: e3e32a06339607e4fb95d5797f4e1456eeffdf6e1cb434b9fa9f21dce40ca69b -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -8,7 +8,7 @@
 
 <h1 align="center">Flappy Drone</h1>
 
-<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX 版をダウンロード</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Windows (x64) 版をダウンロード</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">すべてのリリース</a></p>
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX 版をダウンロード</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">すべてのリリース</a></p>
 
 <p align="center">カラー画面付きの EdgeTX 送信機で遊べる、無料のエンドレス FPV アーケードゲームです。進むほどスピードが上がり、銅パイプの隙間はどんどん狭くなります。</p>
 
@@ -70,13 +70,6 @@ TX15、T15 Pro、ST16、PA01 は EdgeTX Companion で動作確認済みです。
 ## ビルドと開発への参加
 
 [開発ガイド](../../CONTRIBUTING.md)に従ってゲームをビルドできます。最初の変更として[序盤のパイプの隙間を広げ](../../CONTRIBUTING.md#make-a-first-change)、EdgeTX とアーケード筐体の両方で試してみましょう。
-
-<details>
-<summary>Windows 版</summary>
-
-64 ビット版 Windows では、Releases から [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) を取得して展開し、**FlappyDrone.exe** を開きます。画面表示は英語です。キーボード、Xbox コントローラー、または USB 接続の送信機を使えます。[USB 送信機の設定](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
-
-</details>
 
 ## クレジット
 

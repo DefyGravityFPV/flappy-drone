@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
+<!-- Source README.md SHA256: e3e32a06339607e4fb95d5797f4e1456eeffdf6e1cb434b9fa9f21dce40ca69b -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -8,7 +8,7 @@
 
 <h1 align="center">Flappy Drone</h1>
 
-<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>تنزيل نسخة EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>تنزيل نسخة Windows (x64)</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">كل الإصدارات</a></p>
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>تنزيل نسخة EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">كل الإصدارات</a></p>
 
 <p align="center" dir="rtl">لعبة أركيد مجانية بلا نهاية لطائرات FPV على أجهزة تحكم EdgeTX ذات الشاشات الملونة. حلّق بين الأنابيب النحاسية بينما تضيق الممرات وتزداد سرعة المسار.</p>
 
@@ -76,13 +76,6 @@
 ## بناء اللعبة وتطويرها والمساهمة فيها
 
 اتّبع [دليل المساهمة](../../CONTRIBUTING.md) لبناء اللعبة. كتعديل أول يمكنك تجربته، [وسّع الممرات بين الأنابيب الأولى](../../CONTRIBUTING.md#make-a-first-change)، ثم جرّب النتيجة على EdgeTX وعلى جهاز الأركيد.
-
-<details>
-<summary>إصدار Windows</summary>
-
-على Windows بإصدار 64 بت، فكّ ضغط [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) من قسم **Releases** وافتح **FlappyDrone.exe**. الواجهة باللغة الإنجليزية وتدعم لوحة المفاتيح ووحدة تحكم Xbox وجهاز تحكم لاسلكي متصل عبر USB. [إعداد جهاز التحكم عبر USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
-
-</details>
 
 ## الشكر والحقوق
 

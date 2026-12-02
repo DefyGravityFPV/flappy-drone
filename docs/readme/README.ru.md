@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
+<!-- Source README.md SHA256: e3e32a06339607e4fb95d5797f4e1456eeffdf6e1cb434b9fa9f21dce40ca69b -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -8,7 +8,7 @@
 
 <h1 align="center">Flappy Drone</h1>
 
-<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Скачать для EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Скачать для Windows (x64)</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Все выпуски</a></p>
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Скачать для EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Все выпуски</a></p>
 
 <p align="center">Бесплатная FPV-аркада для пультов EdgeTX с цветным экраном. Летите по бесконечной трассе между медными трубами. Чем дальше, тем уже просветы и выше скорость.</p>
 
@@ -70,13 +70,6 @@
 ## Сборка, развитие и участие
 
 Соберите игру по [руководству для участников](../../CONTRIBUTING.md). В качестве первого изменения [расширьте просветы между трубами в начале трассы](../../CONTRIBUTING.md#make-a-first-change) и испытайте результат на EdgeTX и в версии для аркадного автомата.
-
-<details>
-<summary>Версия для Windows</summary>
-
-В 64-разрядной Windows распакуйте [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) из раздела Releases и запустите **FlappyDrone.exe**. Интерфейс на английском языке поддерживает клавиатуру, контроллер Xbox и пульт, подключённый по USB. [Настройка пульта по USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
-
-</details>
 
 ## Авторы
 

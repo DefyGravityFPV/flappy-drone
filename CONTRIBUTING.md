@@ -26,7 +26,7 @@ git commit -m "Give first-time pilots more room"
 git push --set-upstream origin HEAD
 ```
 
-Open a GitHub pull request against the project's `main` and report the checks you ran. GitHub runs the [Windows contribution check](#windows-contribution-check) on the pull request. Keep packages, simulator captures and logs in ignored local folders.
+Open a GitHub pull request against the project's `main` and report the checks you ran. GitHub runs the [EdgeTX and cabinet contribution check](#edgetx-and-cabinet-contribution-check) on the pull request. Keep packages, simulator captures and logs in ignored local folders.
 
 ## Build and test
 
@@ -45,9 +45,9 @@ The build writes the verified game ZIP to `dist/FlappyDrone-EdgeTX.zip`, a nativ
 
 The [difficulty benchmark](tools/human-flight.lua) reports clears at 10, 30, and 50. It uses visible gaps sampled at 20 Hz, bounded stick travel, rounded aim, and reaction delay. The slower and delayed-turn profiles leave less time for each turn. The full test also checks that the cabinet clears and crashes in the same places under the same inputs.
 
-### Windows contribution check
+### EdgeTX and cabinet contribution check
 
-GitHub builds the EdgeTX and Windows players, exports the cabinet, and runs smoke tests and the translation check from a clean checkout. Run the EdgeTX and cabinet checks from the repository root with PowerShell and Lua on `PATH`. Replace `lua5.3` with the full path to your Lua executable if needed. See the [Windows player checks](#windows-player) below.
+GitHub builds the EdgeTX ZIP, exports the cabinet, and runs smoke tests and the translation check from a clean checkout. Run the same checks from the repository root with PowerShell and Lua on `PATH`. Replace `lua5.3` with the full path to your Lua executable if needed.
 
 ```powershell
 pwsh -NoProfile -NonInteractive -File tools/package.ps1 -SkipPlaythrough
@@ -56,23 +56,6 @@ pwsh -NoProfile -NonInteractive -File tools/check-readme-translations.ps1 -Stric
 ```
 
 This package-only check uses isolated fixtures and runs without Companion, video tools, or a physical radio.
-
-### Windows player
-
-Use 64-bit PowerShell 7, the Windows .NET Framework C# compiler, and the MSVC x64 build tools and Windows SDK. Run these commands from the repository root.
-
-```powershell
-pwsh -NoProfile -File tools/package-windows.ps1
-pwsh -NoProfile -File tools/test-windows.ps1
-```
-
-On its first run, the build downloads and verifies the pinned Lua 5.3.6 source archive. For an offline build, use `-LuaArchive <path-to-lua-5.3.6.tar.gz>`. To reuse a trusted x64 Lua 5.3 DLL and skip the MSVC step, use `-LuaDll <path-to-lua53.dll>`. [Official Lua downloads and checksums](https://www.lua.org/ftp/)
-
-Extract `dist/FlappyDrone-Windows-x64.zip` to a disposable folder and launch **FlappyDrone.exe**. Confirm that **Enter** starts a run and **Esc** pauses it. Open **Controls** with **C**. Check that an XInput controller's triggers change altitude and that **Capture low** and **Capture high** identify the axis and its direction for an attached USB joystick. The build writes an expanded test copy under `.build/` and generates the cabinet from the same source used by the radio package.
-
-The automated Windows replay runs the built Lua engine with modeled controls and disposable score files. It exercises trigger release, reversed USB calibration, ambiguous axes, and a scored gap. Connect physical devices to check their Windows enumeration and input reports.
-
-With FFmpeg and FFprobe on `PATH`, run `pwsh -NoProfile -File tools/record-windows.ps1` for a scripted playthrough with game audio. The recorder uses the packaged renderer and stores the MP4 in `dist/FlappyDrone-Windows-Playthrough.mp4`.
 
 ### Radio verification
 
@@ -84,7 +67,7 @@ With FFmpeg and FFprobe on `PATH`, run `pwsh -NoProfile -File tools/record-windo
 
 Give new pilots more room in the opening pipes. In [flight.lua](sd/SCRIPTS/FlappyDrone/flight.lua), find `gapByScore` and change its first entry from `{0, 82}` to `{0, 90}`. The opening gap grows by eight pixels, and the game tapers to the next gap size by score three. The [standalone Tools launcher](sd/SCRIPTS/TOOLS/Flappy%20Drone.lua) and [cabinet adapter](arcade/adapter.lua) both use this table. Keep the one-point-per-gap rule in `flight.step`.
 
-Run the [Windows contribution check](#windows-contribution-check) to rebuild the SD ZIP and cabinet export. The smoke test drives the shipped cabinet through `new`, `draw`, and `step` and compares its flight outcomes with the packaged standalone using the same inputs. It checks that neutral throttle clears the opening pipe for one point. Verify the standalone package with a disposable Windows SD folder.
+Run the [EdgeTX and cabinet contribution check](#edgetx-and-cabinet-contribution-check) to rebuild the SD ZIP and cabinet export. The smoke test drives the shipped cabinet through `new`, `draw`, and `step` and compares its flight outcomes with the packaged standalone using the same inputs. It checks that neutral throttle clears the opening pipe for one point. Verify the EdgeTX package with a disposable SD folder using the Windows installer.
 
 ```powershell
 $fixturePath = Join-Path $PWD ('.build/install-sd-' + [guid]::NewGuid().ToString('N'))

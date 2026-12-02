@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
+<!-- Source README.md SHA256: e3e32a06339607e4fb95d5797f4e1456eeffdf6e1cb434b9fa9f21dce40ca69b -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -8,7 +8,7 @@
 
 <h1 align="center">Flappy Drone</h1>
 
-<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX için indir</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Windows (x64) için indir</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Tüm sürümler</a></p>
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>EdgeTX için indir</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Tüm sürümler</a></p>
 
 <p align="center">Renkli ekranlı EdgeTX kumandaları için ücretsiz, sonsuz bir FPV arcade oyunu. Parkur hızlanıp açıklıklar daralırken bakır boruların arasından uçun.</p>
 
@@ -70,13 +70,6 @@ Oyun kumandanın menü dilini kullanır. Basitleştirilmiş Çince (简体中文
 ## Derleme, geliştirme ve katkı
 
 Oyunu [katkı kılavuzunu](../../CONTRIBUTING.md) izleyerek derleyin. İlk oynanabilir değişiklik olarak [başlangıçtaki boru açıklıklarını genişletin](../../CONTRIBUTING.md#make-a-first-change) ve sonucu EdgeTX'te ve arcade kabininde deneyin.
-
-<details>
-<summary>Windows sürümü</summary>
-
-64 bit Windows'ta Releases bölümünden indirdiğiniz [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) dosyasını açın ve **FlappyDrone.exe** dosyasını çalıştırın. İngilizce arayüz klavye, Xbox kumandası ve USB üzerinden bağlanan radyo kumandasını destekler. [USB kumanda kurulumu](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md#play-over-usb-on-windows)
-
-</details>
 
 ## Yapımcılar
 

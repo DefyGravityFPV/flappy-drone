@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 1e0b4f8ea514f44dc31d58b04cf6305ef72ff27a317bb852215ba3a2d539e67e -->
+<!-- Source README.md SHA256: e3e32a06339607e4fb95d5797f4e1456eeffdf6e1cb434b9fa9f21dce40ca69b -->
 
 <p align="center">
   <a href="../../README.md" lang="en">English</a> · <a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.de.md" lang="de">Deutsch</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt-BR.md" lang="pt-BR">Português (Brasil)</a><br>
@@ -8,7 +8,7 @@
 
 <h1 align="center">Flappy Drone</h1>
 
-<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Завантажити для EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip"><strong>Завантажити для Windows (x64)</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Усі випуски</a></p>
+<p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Завантажити для EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">Усі випуски</a></p>
 
 <p align="center">Безкоштовна FPV-аркада для пультів EdgeTX із кольоровим екраном. Летіть нескінченною трасою між мідними трубами. Що далі, то вужчі проміжки й вища швидкість.</p>
 
@@ -70,13 +70,6 @@
 ## Збірка, розвиток і участь у проєкті
 
 Зберіть гру за [посібником для учасників проєкту](../../CONTRIBUTING.md). Для першої зміни [збільште проміжки між трубами на початку траси](../../CONTRIBUTING.md#make-a-first-change) й випробуйте результат на EdgeTX і у версії для аркадного автомата.
-
-<details>
-<summary>Версія для Windows</summary>
-
-У 64-розрядній Windows розпакуйте [`FlappyDrone-Windows-x64.zip`](https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-Windows-x64.zip) із розділу Releases й запустіть **FlappyDrone.exe**. Англомовний інтерфейс підтримує клавіатуру, контролер Xbox і пульт, під’єднаний через USB. [Налаштування підключення пульта через USB](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/docs/readme/README.uk.md#play-over-usb-on-windows)
-
-</details>
 
 ## Автори
 
