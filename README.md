@@ -26,7 +26,7 @@
 
 <p align="center"><a href="https://github.com/DefyGravityFPV/flappy-drone/releases/latest/download/FlappyDrone-EdgeTX.zip"><strong>Download for EdgeTX</strong></a> · <a href="https://github.com/DefyGravityFPV/flappy-drone/releases">All releases</a></p>
 
-<p align="center">A free, endless FPV arcade game for color EdgeTX radios. Fly through copper pipes as the gaps tighten and the course speeds up.</p>
+<p align="center">A free, endless FPV arcade game for color-screen EdgeTX radios. Fly through copper pipes as the gaps tighten and the course speeds up.</p>
 
 <p align="center"><a href="#install"><strong>Install on EdgeTX</strong></a> · <a href="#radio-compatibility"><strong>Supported radios</strong></a> · <a href="https://github.com/DefyGravityFPV/game-portfolio">More games</a></p>
 
@@ -50,7 +50,7 @@
 
 ## Radio compatibility
 
-Requires a color EdgeTX radio with a screen of at least **320 × 240**.
+Requires a color-screen EdgeTX radio with a display resolution of at least **320 × 240**.
 
 - **RadioMaster** TX15, TX16S MK3, GX15, and GX10, including their MAX versions
 - **Jumper** T15 Pro, T15-H7, T18-H7, and T22
